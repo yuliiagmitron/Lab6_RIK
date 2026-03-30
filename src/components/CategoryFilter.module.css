@@ -1,0 +1,32 @@
+.wrapper {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.btn {
+  padding: 8px 18px;
+  border: 2px solid #e0d8cc;
+  border-radius: 24px;
+  background: white;
+  cursor: pointer;
+  font-size: 0.9rem;
+  color: #555;
+  transition: all 0.2s;
+}
+
+.btn:hover {
+  border-color: #4a7c59;
+  color: #4a7c59;
+}
+
+.active {
+  background: #4a7c59;
+  color: white;
+  border-color: #4a7c59;
+}
+
+.active:hover {
+  background: #3d6a4b;
+  color: white;
+}

@@ -1,0 +1,179 @@
+.page {
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.back {
+  background: none;
+  border: none;
+  font-size: 1rem;
+  color: #4a7c59;
+  cursor: pointer;
+  margin-bottom: 16px;
+  font-weight: 500;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.back:hover {
+  text-decoration: underline;
+}
+
+.hero {
+  position: relative;
+  border-radius: 16px;
+  overflow: hidden;
+  height: 350px;
+  margin-bottom: 24px;
+}
+
+.image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.overlay {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  padding: 24px;
+  background: linear-gradient(transparent, rgba(0, 0, 0, 0.7));
+  color: white;
+}
+
+.category {
+  background: rgba(74, 124, 89, 0.9);
+  padding: 4px 14px;
+  border-radius: 20px;
+  font-size: 0.85rem;
+  font-weight: 500;
+}
+
+.title {
+  font-size: 2rem;
+  margin: 12px 0 8px;
+}
+
+.time {
+  font-size: 0.95rem;
+  opacity: 0.9;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.actions {
+  display: flex;
+  gap: 12px;
+  margin-bottom: 24px;
+  flex-wrap: wrap;
+}
+
+.actionBtn {
+  padding: 10px 20px;
+  border: 2px solid #e0d8cc;
+  border-radius: 10px;
+  background: white;
+  cursor: pointer;
+  font-size: 0.9rem;
+  font-weight: 500;
+  transition: all 0.2s;
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.actionBtn:hover {
+  border-color: #4a7c59;
+}
+
+.likeActive {
+  background: #fff0f0;
+  border-color: #e88;
+}
+
+.favActive {
+  background: #fff0f0;
+  border-color: #e88;
+}
+
+.deleteBtn:hover {
+  border-color: #d9534f;
+  color: #d9534f;
+}
+
+.description {
+  font-size: 1.05rem;
+  line-height: 1.6;
+  color: #555;
+  margin-bottom: 32px;
+}
+
+.sections {
+  display: grid;
+  grid-template-columns: 1fr 1.5fr;
+  gap: 32px;
+}
+
+.sectionTitle {
+  font-size: 1.3rem;
+  color: #4a7c59;
+  margin-bottom: 16px;
+  padding-bottom: 8px;
+  border-bottom: 2px solid #e0d8cc;
+}
+
+.ingredientList {
+  list-style: none;
+  padding: 0;
+}
+
+.ingredient {
+  padding: 8px 0;
+  border-bottom: 1px solid #f0ece4;
+  font-size: 0.95rem;
+}
+
+.ingredient::before {
+  content: '• ';
+  color: #4a7c59;
+  font-weight: bold;
+}
+
+.stepList {
+  padding-left: 20px;
+}
+
+.step {
+  padding: 8px 0;
+  font-size: 0.95rem;
+  line-height: 1.5;
+}
+
+.step + .step {
+  margin-top: 4px;
+}
+
+.notFound {
+  text-align: center;
+  color: #888;
+  font-size: 1.2rem;
+  margin-top: 60px;
+}
+
+@media (max-width: 640px) {
+  .sections {
+    grid-template-columns: 1fr;
+  }
+
+  .hero {
+    height: 250px;
+  }
+
+  .title {
+    font-size: 1.5rem;
+  }
+}
